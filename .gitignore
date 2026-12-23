@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .DS_Store
+clinic.db
+clinic.db-journal
+clinic.db-wal
+clinic.db-shm
